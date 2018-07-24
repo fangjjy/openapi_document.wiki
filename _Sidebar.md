@@ -8,7 +8,31 @@
    * 房源导入接口
       * [出售住宅房源](https://github.com/fangjjy/openapi_document/wiki/%E5%87%BA%E5%94%AE%E4%BD%8F%E5%AE%85%E6%88%BF%E6%BA%90%E5%AF%BC%E5%85%A5%E6%8E%A5%E5%8F%A3)
       * [出售别墅房源](https://github.com/fangjjy/openapi_document/wiki/%E5%87%BA%E5%94%AE%E5%88%AB%E5%A2%85%E6%88%BF%E6%BA%90%E5%AF%BC%E5%85%A5%E6%8E%A5%E5%8F%A3)
+      * 出售商铺房源
+      * 出售写字楼房源
+      * 出租住宅房源
+      * 出租别墅房源
+      * 出租商铺房源
+      * 出租写字楼房源
+   * 房源修改接口
+      * 出售住宅房源
+      * 出售别墅房源
+      * 出售商铺房源
+      * 出售写字楼房源
+      * 出租住宅房源
+      * 出租别墅房源
+      * 出租商铺房源
+      * 出租写字楼房源
+   * 房源删除接口
    * 房源查询接口
+      * 房源列表查询接口
+      * 房源详情查询接口
    * 房源图片接口
+      * 获取房源图片列表接口
+      * 上传房源图片接口
+      * 修改房源图片名称接口
+      * 删除房源图片接口
+      * 房源图片批量上传接口
+      * 设置标题图接口
 * [错误代码](https://github.com/fangjjy/openapi_document/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
 * [FAQ](https://github.com/fangjjy/openapi_document/wiki/FAQ)
