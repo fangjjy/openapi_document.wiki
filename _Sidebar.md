@@ -36,7 +36,7 @@
       * 房源图片批量上传
       * 设置标题图
    * 推广相关接口
-      * 房源推广/取消推广
+      * [房源推广/取消推广](https://github.com/fangjjy/openapi_document/wiki/%E6%88%BF%E6%BA%90%E6%8E%A8%E5%B9%BF%E5%8F%96%E6%B6%88%E6%8E%A8%E5%B9%BF%E6%8E%A5%E5%8F%A3)
    * 经纪人信息查询接口
       * 获取经纪人BuserID
 * [错误代码](https://github.com/fangjjy/openapi_document/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
