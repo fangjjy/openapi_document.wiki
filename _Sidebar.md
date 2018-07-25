@@ -24,6 +24,7 @@
       * 出租商铺房源
       * 出租写字楼房源
    * 房源删除接口
+      * [房源删除](https://github.com/fangjjy/openapi_document/wiki/%E6%88%BF%E6%BA%90%E5%88%A0%E9%99%A4%E6%8E%A5%E5%8F%A3)
    * 房源查询接口
       * 房源列表查询
       * 房源详情查询
@@ -34,5 +35,9 @@
       * 删除房源图片
       * 房源图片批量上传
       * 设置标题图
+   * 推广相关接口
+      * 房源推广/取消推广
+   * 经纪人信息查询接口
+      * 获取经纪人BuserID
 * [错误代码](https://github.com/fangjjy/openapi_document/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
 * [FAQ](https://github.com/fangjjy/openapi_document/wiki/FAQ)
