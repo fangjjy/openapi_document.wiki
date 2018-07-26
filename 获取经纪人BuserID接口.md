@@ -4,13 +4,7 @@
 
 ## 输入参数
 
-| 参数                | 类型          | 是否必需 | 说明                                                                                                                                          |
-|---------------|----------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-|userName|String|是|经纪云通行证用户名|
-|pwd|String|是|经纪云通行证密码密文|
-|companyId|Int|是|经纪云Key明文ID|
-|dataType|String|否|返回的数据可是，默认json(可传递的指json或xml)|
-
+无
 
 ## 输出参数
 
@@ -32,12 +26,6 @@ Content-Type: application/x-www-form-urlencoded
 KeyId: 6356968983123
 DataType: json
 content-length: 1627
-
-
-------------Body---------------
-
-userName=zhangsan&pwd=OX3txP6iNQg5ALopDC7LrA%3D%3D&companyId=10273
-
 ```
 
 ## success返回示例
