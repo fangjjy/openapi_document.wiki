@@ -28,3 +28,5 @@ ptype生效的前提：
 没有设置HouseType的值或设置错误的HouseType值；解决方法：请正确设置该值，该值只允许Sale、Lease（值区分大小写）。
 ## 10.录入或修改房源上述值都正确设置，仍然提示没有设置DataType 或房源类型类型错误
 原因可能是提交数据的方式有问题；解决方法：使用Post传递了该值，一定要在请求头中添加Content-Type:application/x-www-form-urlencoded,且提交的Post数据一定是Form表单形式（key=va1&key2=val2&key3=val3……），切勿使用Json或xml序列化之后的实体数据。
+## 11.提示：对不起您没有相关权限，请开通搜房帮相关权限
+原因：该经纪人没有购买端口类相关产品权限；解决方法：请购买开通端口类产品权限。
