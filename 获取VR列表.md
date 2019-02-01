@@ -40,21 +40,21 @@ KeyId: 6356968983123
 		"ProjName": "",
 		"HouseType": "",
 		"VrURL": "",
-        "VrId": "",
-        "CoverImg": "",
-        "HouseSummary": "",
-        "Source" : "",
-        "Scope": ""
+                "VrId": "",
+                "CoverImg": "",
+                "HouseSummary": "",
+                "Source" : "",
+                "Scope": ""
 	}, {
 		"AreaName": "",
 		"ProjName": "",
 		"HouseType": "",
 		"VrURL": "",
-        "VrId": "",
-        "CoverImg": "",
-        "HouseSummary": "",
-        "Source" : "",
-        "Scope": ""
+                "VrId": "",
+                "CoverImg": "",
+                "HouseSummary": "",
+                "Source" : "",
+                "Scope": ""
 	}]
 }
 
