@@ -6,7 +6,7 @@
 
 | 参数                | 类型          | 说明                                                                                                                                          |
 |---------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-|purposeType|String|物业类型（说明：物业类型 全部：All 住宅：House 别墅：Villa 商铺：Shop 写字楼：Office）|
+|purposeType|String|物业类型（说明：物业类型 住宅：House 别墅：Villa 商铺：Shop 写字楼：Office）|
 |houseType|String|房源类型 售:Sale; 租:Lease|
 |projName|String|楼盘名称|
 |projcode|String|楼盘编号|
