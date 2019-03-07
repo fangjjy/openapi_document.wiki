@@ -30,8 +30,7 @@
       * [房源详情查询](https://github.com/fangjjy/openapi_document/wiki/%E6%88%BF%E6%BA%90%E8%AF%A6%E6%83%85%E6%8E%A5%E5%8F%A3)
    * 房源图片接口
       * [获取房源图片列表](https://github.com/fangjjy/openapi_document/wiki/%E8%8E%B7%E5%8F%96%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E5%88%97%E8%A1%A8%E6%8E%A5%E5%8F%A3)
-      * [上传房源图片](https://github.com/fangjjy/openapi_document/wiki/%E4%B8%8A%E4%BC%A0%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87)
-      * [修改房源图片名称](https://github.com/fangjjy/openapi_document/wiki/%E4%BF%AE%E6%94%B9%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E5%90%8D%E7%A7%B0)
+      * [上传房源图片](https://github.com/fangjjy/openapi_document/wiki/%E4%B8%8A%E4%BC%A0%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87)      
       * [删除房源图片](https://github.com/fangjjy/openapi_document/wiki/%E5%88%A0%E9%99%A4%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%8E%A5%E5%8F%A3)
       * [房源图片批量上传](https://github.com/fangjjy/openapi_document/wiki/%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%89%B9%E9%87%8F%E4%B8%8A%E4%BC%A0%E6%8E%A5%E5%8F%A3)
       * [设置标题图](https://github.com/fangjjy/openapi_document/wiki/%E8%AE%BE%E7%BD%AE%E6%A0%87%E9%A2%98%E5%9B%BE%E6%8E%A5%E5%8F%A3)
