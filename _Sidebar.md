@@ -4,7 +4,7 @@
 * [接口的授权](https://github.com/fangjjy/openapi_document/wiki/%E6%8E%A5%E5%8F%A3%E7%9A%84%E6%8E%88%E6%9D%83)
 * [接口的调用及示例](https://github.com/fangjjy/openapi_document/wiki/%E6%8E%A5%E5%8F%A3%E7%9A%84%E8%B0%83%E7%94%A8%E5%8F%8A%E7%A4%BA%E4%BE%8B)
 * [接口返回格式说明](https://github.com/fangjjy/openapi_document/wiki/%E6%8E%A5%E5%8F%A3%E8%BF%94%E5%9B%9E%E6%A0%BC%E5%BC%8F%E8%AF%B4%E6%98%8E)
-* 接口文档
+* 经纪人接口文档
    * 房源导入接口
       * [出售住宅房源](https://github.com/fangjjy/openapi_document/wiki/%E5%87%BA%E5%94%AE%E4%BD%8F%E5%AE%85%E6%88%BF%E6%BA%90%E5%AF%BC%E5%85%A5%E6%8E%A5%E5%8F%A3)
       * [出售别墅房源](https://github.com/fangjjy/openapi_document/wiki/%E5%87%BA%E5%94%AE%E5%88%AB%E5%A2%85%E6%88%BF%E6%BA%90%E5%AF%BC%E5%85%A5%E6%8E%A5%E5%8F%A3)
@@ -44,3 +44,7 @@
 * [错误代码](https://github.com/fangjjy/openapi_document/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
 * [版本更新](https://github.com/fangjjy/openapi_document/wiki/%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0)
 * [FAQ](https://github.com/fangjjy/openapi_document/wiki/FAQ)
+* 企业接口文档（内容完善中，敬请期待）
+   * 接入接口的流程
+   * 接口的授权
+   * 企业房源导入接口
