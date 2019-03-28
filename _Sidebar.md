@@ -44,7 +44,7 @@
 * [错误代码](https://github.com/fangjjy/openapi_document/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
 * [版本更新](https://github.com/fangjjy/openapi_document/wiki/%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0)
 * [FAQ](https://github.com/fangjjy/openapi_document/wiki/FAQ)
-* 企业接口文档（内容完善中，敬请期待）
-   * 企业接口接入流程
+* 企业接口文档（内容完善中）
+   * [企业接口接入流程](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%8E%A5%E5%8F%A3%E6%8E%A5%E5%85%A5%E6%B5%81%E7%A8%8B)
    * [企业接口的授权](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%8E%A5%E5%8F%A3%E7%9A%84%E6%8E%88%E6%9D%83)
    * 企业房源导入接口
