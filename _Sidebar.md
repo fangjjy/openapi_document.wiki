@@ -46,5 +46,5 @@
 * [FAQ](https://github.com/fangjjy/openapi_document/wiki/FAQ)
 * 企业接口文档（内容完善中，敬请期待）
    * 企业接口接入流程
-   * 企业接口的授权
+   * [企业接口的授权](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%8E%A5%E5%8F%A3%E7%9A%84%E6%8E%88%E6%9D%83)
    * 企业房源导入接口
