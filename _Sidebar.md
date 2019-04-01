@@ -41,10 +41,7 @@
    * VR相关接口
       * [VR列表获取](https://github.com/fangjjy/openapi_document/wiki/%E8%8E%B7%E5%8F%96VR%E5%88%97%E8%A1%A8)
       * [VR绑定/解绑](https://github.com/fangjjy/openapi_document/wiki/VR%E7%BB%91%E5%AE%9A%E8%A7%A3%E7%BB%91)
-* [错误代码](https://github.com/fangjjy/openapi_document/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
-* [版本更新](https://github.com/fangjjy/openapi_document/wiki/%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0)
-* [FAQ](https://github.com/fangjjy/openapi_document/wiki/FAQ)
-* 企业接口文档（内容完善中）
+* 企业接口文档
    * [企业接口接入流程](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%8E%A5%E5%8F%A3%E6%8E%A5%E5%85%A5%E6%B5%81%E7%A8%8B)
    * [企业接口的授权](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%8E%A5%E5%8F%A3%E7%9A%84%E6%8E%88%E6%9D%83)
    * 企业房源导入接口
@@ -59,3 +56,6 @@
     * 企业房源图片接口
        * [出售房源图片导入](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%8E%A5%E5%8F%A3_%E5%87%BA%E5%94%AE%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
        * [出租房源图片导入](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%8E%A5%E5%8F%A3_%E5%87%BA%E7%A7%9F%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
+* [错误代码](https://github.com/fangjjy/openapi_document/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
+* [版本更新](https://github.com/fangjjy/openapi_document/wiki/%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0)
+* [FAQ](https://github.com/fangjjy/openapi_document/wiki/FAQ)
