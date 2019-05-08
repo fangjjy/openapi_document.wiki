@@ -56,6 +56,8 @@
     * 企业房源图片接口
        * [出售房源图片导入](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%8E%A5%E5%8F%A3_%E5%87%BA%E5%94%AE%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
        * [出租房源图片导入](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%8E%A5%E5%8F%A3_%E5%87%BA%E7%A7%9F%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
+       * [查询出租房源图片]
+(https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%8E%A5%E5%8F%A3_%E6%9F%A5%E8%AF%A2%E5%87%BA%E7%A7%9F%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87)
 * [错误代码](https://github.com/fangjjy/openapi_document/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
 * [版本更新](https://github.com/fangjjy/openapi_document/wiki/%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0)
 * [FAQ](https://github.com/fangjjy/openapi_document/wiki/FAQ)
