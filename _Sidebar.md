@@ -71,6 +71,11 @@
       * [出租别墅房源](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E4%BF%AE%E6%94%B9%E6%8E%A5%E5%8F%A3_%E5%87%BA%E7%A7%9F%E5%88%AB%E5%A2%85)
       * [出租商铺房源](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E4%BF%AE%E6%94%B9%E6%8E%A5%E5%8F%A3_%E5%87%BA%E7%A7%9F%E5%95%86%E9%93%BA)
       * [出租写字楼房源](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E4%BF%AE%E6%94%B9%E6%8E%A5%E5%8F%A3_%E5%87%BA%E7%A7%9F%E5%86%99%E5%AD%97%E6%A5%BC)
+  * 企业房源状态修改接口
+       * [无效出租房源](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E7%8A%B6%E6%80%81%E4%BF%AE%E6%94%B9%E6%8E%A5%E5%8F%A3_%E6%97%A0%E6%95%88%E5%87%BA%E7%A7%9F%E6%88%BF%E6%BA%90)
+       * [无效出售房源](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E7%8A%B6%E6%80%81%E4%BF%AE%E6%94%B9%E6%8E%A5%E5%8F%A3_%E6%97%A0%E6%95%88%E5%87%BA%E5%94%AE%E6%88%BF%E6%BA%90)
+       * [放盘出租房源](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E7%8A%B6%E6%80%81%E4%BF%AE%E6%94%B9%E6%8E%A5%E5%8F%A3_%E6%94%BE%E7%9B%98%E5%87%BA%E7%A7%9F%E6%88%BF%E6%BA%90)
+       * [放盘出售房源](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E7%8A%B6%E6%80%81%E4%BF%AE%E6%94%B9%E6%8E%A5%E5%8F%A3_%E6%94%BE%E7%9B%98%E5%87%BA%E5%94%AE%E6%88%BF%E6%BA%90)
     * 企业房源图片接口
        * [出售房源图片导入](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%8E%A5%E5%8F%A3_%E5%87%BA%E5%94%AE%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
        * [出租房源图片导入](https://github.com/fangjjy/openapi_document/wiki/%E4%BC%81%E4%B8%9A%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E6%8E%A5%E5%8F%A3_%E5%87%BA%E7%A7%9F%E6%88%BF%E6%BA%90%E5%9B%BE%E7%89%87%E5%AF%BC%E5%85%A5)
